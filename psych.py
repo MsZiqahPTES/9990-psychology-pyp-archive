@@ -79,7 +79,6 @@ LOCAL_FOLDERS = {
 for folder_path in LOCAL_FOLDERS.values():
     os.makedirs(folder_path, exist_ok=True)
 
-
 # ==========================================
 # 2. SERVICE ACCOUNT AUTHENTICATION & SYNC
 # ==========================================
@@ -169,7 +168,6 @@ def perform_bulk_sync():
         total_synced += count
         messages.append(msg)
     return total_synced, messages
-
 
 # ==========================================
 # 3. HELPER FUNCTIONS
@@ -268,7 +266,6 @@ def execute_pdf_search(folder_key: str, keyword_string: str) -> list[dict]:
                     continue
     return results
 
-
 # ==========================================
 # 4. APP STATE INITIALIZATION
 # ==========================================
@@ -284,7 +281,6 @@ if 'has_auto_synced' not in st.session_state:
     st.session_state.has_auto_synced = True
     with st.spinner("🚀 Waking up portal & auto-syncing files via Service Account..."):
         perform_bulk_sync()
-
 
 # ==========================================
 # 5. STREAMLIT UI LAYOUT
@@ -318,11 +314,10 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "⚙️ Upload PYP / Admin"
 ])
 
-
 # --- TAB 1: APPROACHES / RESEARCH SEARCH ---
 with tab1:
-    st.subheader("🔍 Search Keyword (Approaches/Issues/Debate & Research Method - Papers 12, 22)")
-    t_kw = st.text_input("Enter Keywords for Papers 12/22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
+    st.subheader("🔍 Search Keyword (Approaches/Issues/Debate & Research Methods)")
+    t_kw = st.text_input("Enter Keywords in Papers 12/22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p12"):
         if t_kw.strip():
@@ -396,7 +391,6 @@ with tab2:
                             key=f"dl_p34_{idx}"
                         )
 
-
 # --- TAB 3: DOWNLOAD HANDOUT MERGED (CART) ---
 with tab3:
     st.subheader("🛒 Download Handout Merged as Worksheet Management")
@@ -432,7 +426,6 @@ with tab3:
         )
     else:
         st.info("🛒 Your cart is currently empty. Search for questions in Tab 1 or Tab 2 and click '➕ Add to Cart' to merge pages here.")
-
 
 # --- TAB 4: DOWNLOAD ANSWER SCHEME ---
 with tab4:
