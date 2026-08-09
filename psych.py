@@ -310,8 +310,8 @@ with st.sidebar:
 
 # --- NAVIGATION TABS ---
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
-    "🔍 Approaches/Research (P12,P22)", 
-    "📊 Specialist Options (P32,P42)", 
+    "🔍 Approaches/Research", 
+    "📊 Specialist Options", 
     "🛒 Download Worksheet", 
     "🔑 Download Answer", 
     "⚙️ Upload PYP / Admin"
