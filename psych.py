@@ -200,7 +200,7 @@ def create_worksheet_docx(basket_items: list) -> io.BytesIO:
         pix = page.get_pixmap(matrix=fitz.Matrix(2, 2))
         img_data = io.BytesIO(pix.tobytes("png"))
 
-        doc.add_picture(img_data, width=Inches(7.8), height=Inches(8.9))
+        doc.add_picture(img_data, width=Inches(7.8), height=Inches(8.8))
 
         if idx < len(basket_items) - 1:
             doc.add_page_break()
@@ -310,17 +310,17 @@ with st.sidebar:
 
 # --- NAVIGATION TABS ---
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
-    "🔍 Approaches / Research (P12, P22)", 
-    "📊 Issues / Debates / Research (P32, P42)", 
-    "🛒 Download Handout Merged", 
-    "🔑 Download Answer Scheme", 
+    "🔍 Approaches/Research (P12,P22)", 
+    "📊 Specialist Options (P32,P42)", 
+    "🛒 Download Worksheet", 
+    "🔑 Download Answer", 
     "⚙️ Upload PYP / Admin"
 ])
 
 
 # --- TAB 1: APPROACHES / RESEARCH SEARCH ---
 with tab1:
-    st.header("🔍 Search Keyword (Approaches & Research - Papers 12, 22)")
+    st.header("🔍 Search Keyword (Approaches/Issues/Debate & Research Method - Papers 12, 22)")
     t_kw = st.text_input("Enter Keywords for Papers 12/22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p12"):
@@ -359,7 +359,7 @@ with tab1:
 
 # --- TAB 2: ISSUES / DEBATES / RESEARCH SEARCH ---
 with tab2:
-    st.header("📊 Search Keyword (Issues, Debates & Research - Papers 32, 42)")
+    st.header("📊 Search Keyword on Specialist Options - Papers 32, 42)")
     p_kw = st.text_input("Enter Keywords for Papers 32/42", placeholder="e.g., reductionism, ethics, longitudinal, interview", key="p34_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p34"):
@@ -398,7 +398,7 @@ with tab2:
 
 # --- TAB 3: DOWNLOAD HANDOUT MERGED (CART) ---
 with tab3:
-    st.header("🛒 Download Handout Merged (Worksheet Management)")
+    st.header("🛒 Download Handout Merged as Worksheet Management")
     
     if st.session_state.handout_basket:
         st.subheader("Selected Pages in Your Cart")
