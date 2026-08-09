@@ -505,7 +505,7 @@ with tab5:
             with col_a:
                 st.link_button("📘 Open Paper 1 & 2 Drive Folder", drive_links.get("paper1_2", "https://drive.google.com"), type="primary", use_container_width=True)
             with col_b:
-                st.link_button("🔑 Open Answer Scheme Drive Folder", drive_links.get("answer_scheme", "https://drive.google.com"), type="primary", use_container_width=True)
+                st.link_button("🔑 Open MarkScheme Drive Folder", drive_links.get("answer_scheme", "https://drive.google.com"), type="primary", use_container_width=True)
             with col_c:
                 st.link_button("📊 Open Paper 3 & 4 Drive Folder", drive_links.get("paper3_4", "https://drive.google.com"), type="primary", use_container_width=True)
 
