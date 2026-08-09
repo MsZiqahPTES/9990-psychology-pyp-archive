@@ -320,7 +320,7 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
 
 # --- TAB 1: APPROACHES / RESEARCH SEARCH ---
 with tab1:
-    st.header("🔍 Search Keyword (Approaches/Issues/Debate & Research Method - Papers 12, 22)")
+    st.subheader("🔍 Search Keyword (Approaches/Issues/Debate & Research Method - Papers 12, 22)")
     t_kw = st.text_input("Enter Keywords for Papers 12/22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p12"):
@@ -359,7 +359,7 @@ with tab1:
 
 # --- TAB 2: ISSUES / DEBATES / RESEARCH SEARCH ---
 with tab2:
-    st.header("📊 Search Keyword on Specialist Options - Papers 32, 42)")
+    st.subheader("📊 Search Keyword on Specialist Options - Papers 32, 42)")
     p_kw = st.text_input("Enter Keywords for Papers 32/42", placeholder="e.g., reductionism, ethics, longitudinal, interview", key="p34_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p34"):
@@ -398,7 +398,7 @@ with tab2:
 
 # --- TAB 3: DOWNLOAD HANDOUT MERGED (CART) ---
 with tab3:
-    st.header("🛒 Download Handout Merged as Worksheet Management")
+    st.subheader("🛒 Download Handout Merged as Worksheet Management")
     
     if st.session_state.handout_basket:
         st.subheader("Selected Pages in Your Cart")
@@ -435,7 +435,7 @@ with tab3:
 
 # --- TAB 4: DOWNLOAD ANSWER SCHEME ---
 with tab4:
-    st.header("🔑 Download Answer Scheme (Marking Schemes)")
+    st.subheader("🔑 Download Answer Scheme (Marking Schemes)")
     col_y, col_m, col_v = st.columns(3)
     with col_y:
         as_year = st.text_input(
@@ -479,7 +479,7 @@ with tab4:
 
 # --- TAB 5: UPLOAD PYP / ADMIN ---
 with tab5:
-    st.header("⚙️ Upload PYP / Admin Dashboard")
+    st.subheader("⚙️ Upload PYP / Admin Dashboard")
     st.caption("Direct shortcuts to Google Drive folder dashboards for fast file uploads and management.")
 
     admin_pwd = st.secrets.get("ADMIN_PASSWORD", "")
