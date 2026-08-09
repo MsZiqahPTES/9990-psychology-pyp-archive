@@ -501,13 +501,12 @@ with tab5:
             st.markdown("### 🌐 Google Drive Web Dashboards")
             st.info("Click below to open your respective Google Drive folders directly in your browser.")
             
-            col_a, col_b = st.columns(2)
+            col_a, col_b, col_c = st.columns(3)
             with col_a:
                 st.link_button("📘 Open Paper 1 & 2 Drive Folder", drive_links.get("paper1_2", "https://drive.google.com"), type="primary", use_container_width=True)
-                st.markdown("<br>", unsafe_allow_html=True)
-                st.link_button("🔑 Open Answer Scheme Drive Folder", drive_links.get("answer_scheme", "https://drive.google.com"), type="primary", use_container_width=True)
-
             with col_b:
+                st.link_button("🔑 Open Answer Scheme Drive Folder", drive_links.get("answer_scheme", "https://drive.google.com"), type="primary", use_container_width=True)
+            with col_c:
                 st.link_button("📊 Open Paper 3 & 4 Drive Folder", drive_links.get("paper3_4", "https://drive.google.com"), type="primary", use_container_width=True)
 
         with admin_tab_upload:
@@ -556,7 +555,6 @@ with tab5:
 
     elif pwd_input:
         st.error("❌ Incorrect Admin Password.")
-
 
 # ==========================================
 # 6. PORTAL FOOTER
