@@ -316,8 +316,8 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
 
 # --- TAB 1: APPROACHES / RESEARCH SEARCH ---
 with tab1:
-    st.subheader("🔍 Search Keyword (Approaches/Issues/Debate & Research Methods)")
-    t_kw = st.text_input("Enter Keywords in Papers 12/22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
+    st.subheader("🔍 Search for Approaches/Issues/Debate & Research Methods")
+    t_kw = st.text_input("Enter Keywords from Paper 12 and Paper 22", placeholder="e.g., cognitive, psychometric, experiment, controls", key="p12_kw")
 
     if st.button("Search Keyword", type="primary", key="btn_search_p12"):
         if t_kw.strip():
